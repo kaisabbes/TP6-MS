@@ -28,7 +28,7 @@ Captures
 
 <img width="1917" height="963" alt="Capture d&#39;écran 2026-12-06 172427" src="https://github.com/user-attachments/assets/68a99d49-b4b1-4452-be8f-2f27c577914c" />
 
-3. Consoles de calcul-service : Tomcat et gRPC Server started (8081/9091 et 8083/9093)
+2. Consoles de calcul-service : Tomcat et gRPC Server started (8081/9091 et 8083/9093)
 
 <img width="1855" height="493" alt="Capture d&#39;écran 2026-12-06 181915" src="https://github.com/user-attachments/assets/2dcae9a7-9741-4884-926b-88aaee0ba345" />
 
@@ -36,7 +36,7 @@ Captures
 
 <img width="1917" height="967" alt="Capture d&#39;écran 2026-12-06 184739" src="https://github.com/user-attachments/assets/4ec1066c-01e6-4d3f-b742-be0ba2c3275e" />
 
-5. Erreur gRPC traduite : {"operateur":"division","a":7,"b":0} (400)
+4. Erreur gRPC traduite : {"operateur":"division","a":7,"b":0} (400)
 
 <img width="1917" height="967" alt="Capture d&#39;écran 2026-12-06 181426" src="https://github.com/user-attachments/assets/60b67a5f-7960-4bb2-97da-447935724e3a" />
 
